@@ -12,6 +12,8 @@
       loop_control:
         loop_var: item
         label: "{{ item.name }}"
+      vars:
+        __autologin_home: "{{ __autologin_getent.ansible_facts.getent_passwd[item.name][4] | default(autologin_home_path ~ '/' ~ item.name, true) }}"
 
 - name: "Configure sudo NOPASSWD"
   when:
