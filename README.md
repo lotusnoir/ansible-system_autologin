@@ -37,22 +37,22 @@ Mean time spent in the role during its CI tests, in a container. The second run 
 
 | Distribution | First run | Second run | Tests |
 |--------------|----------:|-----------:|------:|
-| debian11 | 15.1 s | 11.1 s | 1 |
-| debian12 | 16.0 s | 11.0 s | 1 |
-| debian13 | 16.7 s | 11.9 s | 1 |
-| oraclelinux10 | 4.8 s | 4.4 s | 1 |
-| oraclelinux8 | 15.9 s | 10.8 s | 1 |
-| oraclelinux9 | 4.4 s | 6.3 s | 1 |
-| redhat10 | 5.3 s | 5.1 s | 1 |
-| redhat8 | 16.3 s | 11.8 s | 1 |
-| redhat9 | 16.1 s | 11.4 s | 1 |
-| rocky10 | 7.0 s | 4.2 s | 1 |
-| rocky8 | 16.1 s | 11.7 s | 1 |
-| rocky9 | 16.2 s | 11.4 s | 1 |
-| ubuntu22 | 15.7 s | 7.9 s | 1 |
-| ubuntu24 | 17.2 s | 12.1 s | 1 |
-| ubuntu26 | 6.6 s | 4.9 s | 1 |
-| **Mean** | **12.6 s** | **9.1 s** | 15 |
+| debian11 | 15.4 s | 12.1 s | 1 |
+| debian12 | 17.9 s | 9.9 s | 1 |
+| debian13 | 5.5 s | 5.2 s | 1 |
+| oraclelinux10 | 8.1 s | 3.3 s | 1 |
+| oraclelinux8 | 5.2 s | 2.8 s | 1 |
+| oraclelinux9 | 4.3 s | 3.7 s | 1 |
+| redhat10 | 4.5 s | 3.5 s | 1 |
+| redhat8 | 3.5 s | 2.4 s | 1 |
+| redhat9 | 2.9 s | 1.9 s | 1 |
+| rocky10 | 3.8 s | 2.4 s | 1 |
+| rocky8 | 18.1 s | 10.4 s | 1 |
+| rocky9 | 17.1 s | 13.7 s | 1 |
+| ubuntu22 | 18.2 s | 11.1 s | 1 |
+| ubuntu24 | 4.0 s | 3.0 s | 1 |
+| ubuntu26 | 3.5 s | 2.5 s | 1 |
+| **Mean** | **8.8 s** | **5.9 s** | 15 |
 
 ## Role variables
 
