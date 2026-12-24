@@ -42,6 +42,16 @@
     - __autologin_getent.ansible_facts.getent_passwd[item.name] is not none
     - not home.stat.exists
 
+# The copy also gives the mode of /etc/skel (0755) to the home directory
+- name: "Restrict the new home directory - {{ item.name }}"
+  ansible.builtin.file:
+    path: "{{ __autologin_home }}"
+    state: directory
+    mode: '0750'
+  when:
+    - __autologin_getent.ansible_facts.getent_passwd[item.name] is not none
+    - not home.stat.exists
+
 - name: "Set authorized key on server - {{ item.name }}"
   ansible.posix.authorized_key:
     user: "{{ item.name }}"

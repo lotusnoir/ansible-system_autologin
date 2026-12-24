@@ -15,3 +15,9 @@
       ansible.builtin.command:
         argv: [grep, -qE, '^ssh-ed25519 ', /home/autologintestuser/.ssh/authorized_keys]
       changed_when: false
+
+    - name: Check the home directory is not readable by everyone
+      ansible.builtin.command: 'stat -c %a /home/autologintestuser'
+      register: __check
+      changed_when: false
+      failed_when: __check.stdout != '750'
